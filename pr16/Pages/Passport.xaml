@@ -15,7 +15,7 @@
         </Grid.RowDefinitions>
 
         <Grid Background="White">
-            <Image Source="logo.png" Width="44" Height="44" Margin="8,8,0,0" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+            <Image Source="/pr16;component/logo.png" Width="44" Height="44" Margin="8,8,0,0" HorizontalAlignment="Left" VerticalAlignment="Top"/>
             <Label Content="Электронная приемная компания" Margin="55,1,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" FontWeight="Bold" FontSize="19"/>
             <Label Content="Пермского авиационного техникума им. А. Д. Швецова" Margin="55,24,0,0" HorizontalAlignment="Left" VerticalAlignment="Top"/>
         </Grid>

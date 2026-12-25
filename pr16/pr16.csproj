@@ -71,7 +71,7 @@
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
-    <Page Include="Passport.xaml">
+    <Page Include="Pages\Passport.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
@@ -80,7 +80,7 @@
     <Compile Include="Pages\Statement.xaml.cs">
       <DependentUpon>Statement.xaml</DependentUpon>
     </Compile>
-    <Compile Include="Passport.xaml.cs">
+    <Compile Include="Pages\Passport.xaml.cs">
       <DependentUpon>Passport.xaml</DependentUpon>
     </Compile>
     <Compile Include="Properties\AssemblyInfo.cs">

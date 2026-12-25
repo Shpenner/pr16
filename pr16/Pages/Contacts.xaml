@@ -42,7 +42,7 @@
                 <Label Content="Электронный адрес:"/>
                 <TextBox x:Name="tbEmail" Height="24"/>
             </StackPanel>
-            <Button Grid.Row="1" x:Name="btnNext" Content="Продолжить" Width="150" Height="25" HorizontalAlignment="Right"/>
+            <Button Grid.Row="1" x:Name="btnNext" Click="Next_Click" Content="Продолжить" Width="150" Height="25" HorizontalAlignment="Right"/>
         </Grid>
     </Grid>
 </Page>

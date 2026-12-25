@@ -118,11 +118,11 @@
                         <ColumnDefinition Width="5"/>
                         <ColumnDefinition Width="75"/>
                     </Grid.ColumnDefinitions>
-                    <TextBox x:Name="tbPassportFile" Height="24"/>
-                    <Button Grid.Column="2" Content="Выбрать ..." Height="24"/>
+                    <TextBox x:Name="tbPassportFile" IsReadOnly="True" Height="24"/>
+                    <Button Grid.Column="2" Content="Выбрать ..." Click="ChooseFile_Click" Height="24"/>
                 </Grid>
 
-                <Button Content="Продолжить" Width="150" Height="25" HorizontalAlignment="Right"/>
+                <Button Content="Продолжить" Click="Next_Click" Width="150" Height="25" HorizontalAlignment="Right"/>
             </StackPanel>
         </ScrollViewer>
     </Grid>

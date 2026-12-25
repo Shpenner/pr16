@@ -42,12 +42,12 @@
                             <ColumnDefinition Width="5"/>
                             <ColumnDefinition Width="90"/>
                         </Grid.ColumnDefinitions>
-                        <TextBox x:Name="tbMilitaryFile" Height="24" IsReadOnly="True"/>
-                        <Button Grid.Column="2" x:Name="btnMilitaryFile" Content="Выбрать ..." Height="24"/>
+                        <TextBox x:Name="tbMilitaryFile" IsEnabled="{Binding ElementName=rbMilitaryYes, Path=IsChecked}" Height="24" IsReadOnly="True"/>
+                        <Button Grid.Column="2" x:Name="btnMilitaryFile" Click="ChooseFile_Click" IsEnabled="{Binding ElementName=rbMilitaryYes, Path=IsChecked}" Content="Выбрать ..." Height="24"/>
                     </Grid>
                 </StackPanel>
             </ScrollViewer>
-            <Button Grid.Row="1" x:Name="btnNext" Content="Продолжить" Width="150" Height="25" HorizontalAlignment="Right" Margin="0,5,0,0"/>
+            <Button Grid.Row="1" x:Name="btnNext" Click="Next_Click" Content="Продолжить" Width="150" Height="25" HorizontalAlignment="Right" Margin="0,5,0,0"/>
         </Grid>
     </Grid>
 </Page>
